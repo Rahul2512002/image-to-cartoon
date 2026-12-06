@@ -10,3 +10,6 @@ This project uses **K-Means Clustering** for color quantization, **Bilateral Fil
    ```bash
    git clone https://github.com/Rahul2512002/image-to-cartoon.git
    cd image-to-cartoon
+
+## 📖 Documentation
+For detailed guides, tuning tips, and troubleshooting, check out the [Wiki](https://github.com/Rahul2512002/image-to-cartoon/wiki).
