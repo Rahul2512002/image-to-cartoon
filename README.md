@@ -8,5 +8,5 @@ This project uses **K-Means Clustering** for color quantization, **Bilateral Fil
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Rahul2512002/cartoonify-image.git
-   cd cartoonify-image
+   git clone https://github.com/Rahul2512002/image-to-cartoon.git
+   cd image-to-cartoon
