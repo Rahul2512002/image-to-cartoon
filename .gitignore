@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+
+# Ignore image files (since we're not uploading samples/outputs)
+*.jpg
+*.jpeg
+*.png
